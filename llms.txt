@@ -35,9 +35,10 @@ This is the personal website of Suraj Karakulath, with project write-ups, blog p
 
 ## Blog posts
 
+- [Reflecting on 2026](https://surajkarak.github.io/blog/reflections-2026/): Some thoughts on the year, lessons learnt and expectations for 2027.
 - [Why you can’t vibe-code through a data science project](https://surajkarak.github.io/blog/vibe-coding-data-science-projects/): Knowing what to build, trust, and deploy is the real challenge.
+- [ChatGPT and the problem with personalisation](https://surajkarak.github.io/blog/chatgpt-personalisation-memory/): Not every chat needs to be personalised to your interests
 - [Exploratory data analysis is much more than just fancy graphs](https://surajkarak.github.io/blog/importance-of-eda-data-science/): A crucial, underrated step in every data science process.
 - [Understanding data is half the work](https://surajkarak.github.io/blog/understanding-data-science-projects/): It's critical to spend enough time on this first key step in every data science task
-- [ChatGPT and the problem with personalisation](https://surajkarak.github.io/blog/chatgpt-personalisation-memory/): Not every chat needs to be personalised to your interests
 - [Vibe coding is scary](https://surajkarak.github.io/blog/vibe-coding/): In a good way and a bad way
 - [On context switching and some helpful tools](https://surajkarak.github.io/blog/context-switching/): How I try to deal with this silent productivity killer
